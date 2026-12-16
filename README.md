@@ -1,4 +1,8 @@
 <p align="center">
+  <b>English</b> · <a href="README.ar.md">العربية</a>
+</p>
+
+<p align="center">
   <img src="images/hero.png" alt="Aircast: the settings window and the small panel by the clock" width="100%">
 </p>
 
@@ -56,6 +60,12 @@ The app then lives in a small icon next to the clock.
 
 Tick **Remember my choice** if that device should connect without asking next time.
 
+### The menu of the icon
+
+Right-click the icon to see your TVs, the switch for receiving and Exit.
+
+<img src="images/menu.png" alt="The icon menu, the question before a device connects, and the PIN code" width="100%">
+
 ## Receiving on your PC
 
 <img src="images/receive.png" alt="The Cast to PC page" width="100%">
@@ -72,6 +82,8 @@ Move the mouse over the received picture to see its buttons, or use the keyboard
 
 ## Picture and sound settings
 
+<img src="images/settings.png" alt="The Picture and sound page" width="100%">
+
 | Setting | Choices | Good to know |
 |---|---|---|
 | **Quality** | Low, Medium, High, Max | Max needs a cable or very fast Wi-Fi. |
@@ -82,9 +94,9 @@ Move the mouse over the received picture to see its buttons, or use the keyboard
 
 ## English and Arabic
 
-<img src="images/arabic.png" alt="The app in Arabic, from right to left" width="100%">
+<img src="images/receive-ar.png" alt="The app in Arabic, from right to left" width="100%">
 
-The app follows the language of Windows. You can also choose it in **General**. In Arabic, the whole app goes from right to left.
+The app follows the language of Windows. You can also choose it in **Settings → General**. In Arabic, the whole app goes from right to left.
 
 <details>
 <summary><b>See the light theme</b></summary>
@@ -109,7 +121,7 @@ Android phones cannot do this by themselves: they need an app that sends to an A
 - Check that both are on the same network, not on a guest network.
 - In Windows, set the network to **Private**.
 - Check that the router of that network is on. Without it a TV refuses connections, and some TVs also need internet.
-- Open **General → System check** in the app. It looks at the network, the firewall and the graphics card.
+- Open **Settings → System → Check the system** in the app. It looks at the network, the firewall and the graphics card.
 </details>
 
 <details>
@@ -121,7 +133,7 @@ Set **Sound delay** to 1 second or more. On weak Wi-Fi, also lower **Quality** o
 <details>
 <summary><b>The phone connects, but there is sound and no picture</b></summary>
 
-Update to version 1.2.1 or newer. If the app asks you to connect again, start screen mirroring on the phone once more. You can also set **Cast to PC → Size** to 1080p.
+Update to version 1.2.1 or newer. If the app asks you to connect again, start screen mirroring on the phone once more. You can also set **Cast to PC → Picture → Size** to 1080p.
 </details>
 
 <details>
