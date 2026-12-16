@@ -1,21 +1,149 @@
-# Aircast
+<p align="center">
+  <img src="images/hero.png" alt="Aircast: the settings window and the small panel by the clock" width="100%">
+</p>
 
-Wireless screen sharing for Windows. It sends your PC's screen and sound to a TV, and receives the screen of a phone, tablet or computer on your PC.
+<h1 align="center">Aircast</h1>
 
-## Download
+<p align="center">
+  <b>Wireless screen sharing for Windows.</b><br>
+  Show your PC on a TV, and show a phone, tablet or another computer on your PC.
+</p>
 
-Get the installer from [the latest release](https://github.com/Malsoair/Aircast/releases/latest).
+<p align="center">
+  <a href="https://github.com/Malsoair/Aircast/releases/latest"><img src="https://img.shields.io/github/v/release/Malsoair/Aircast?label=version&color=4a6cf7" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-4a6cf7" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/language-English%20%7C%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-8a4fd0" alt="English and Arabic">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-GPL%203.0-12809a" alt="GPL 3.0"></a>
+</p>
 
-- Needs 64-bit Windows 10 or 11. No administrator needed.
-- Windows may warn that the file is not signed: click **More info**, then **Run anyway**.
-- If Windows asks about the network, choose **Allow**. Without it, other devices cannot find the PC.
+<h3 align="center"><a href="https://github.com/Malsoair/Aircast/releases/latest">⬇ Download for Windows</a></h3>
 
-## Updates
+---
 
-The app looks here for a new version once a day, or when you click **Check for updates** in its settings. It never installs one without your click.
+## What it does
+
+| | |
+|---|---|
+| 📺 **PC to TV** | Send a whole screen, or only one window, with sound. Up to 1080p at 60 fps. |
+| 📱 **Phone to PC** | See an iPhone, iPad or Mac on your PC, with its sound. |
+| 💻 **PC to PC** | Send the screen of one PC to another one that has Aircast. |
+| 🎬 **Videos and photos** | Play videos sent from apps such as YouTube, and view photos and slideshows. |
+| ⏺ **Record** | Save the received screen as a video or a screenshot. |
+| 🔒 **You decide who connects** | Accept or decline each new device, or use a PIN code. |
+
+Everything stays on your own network. There is no account, no ads and no tracking.
+
+## Quick start
+
+### Install
+
+1. Download `Aircast-…-Setup.exe` from [the latest release](https://github.com/Malsoair/Aircast/releases/latest) and open it. No administrator is needed.
+2. Windows may warn that the file is not signed. Click **More info**, then **Run anyway**.
+3. If Windows asks about the network, choose **Allow**. Without it, other devices cannot find the PC.
+
+The app then lives in a small icon next to the clock.
+
+### Show your PC on a TV
+
+1. Click the icon next to the clock.
+2. Click your TV in the list. Some TVs show a code the first time: type it in.
+3. To stop, click the same TV again.
+
+### Show a phone or tablet on the PC
+
+1. Check that **Receive device screen** is on in the panel.
+2. On the iPhone or iPad, open Control Center and tap **Screen Mirroring**. On a Mac, use the same button in the menu bar.
+3. Choose your PC, then click **Allow** on the PC.
+
+Tick **Remember my choice** if that device should connect without asking next time.
+
+### Send one PC to another
+
+Install Aircast on both PCs. The other PC appears in the list, like a TV.
+
+## Receiving on your PC
+
+<img src="images/receive.png" alt="The Cast to PC page" width="100%">
+
+Move the mouse over the received picture to see its buttons, or use the keyboard:
+
+| Key | Action | Key | Action |
+|:---:|---|:---:|---|
+| `F` | Full screen | `C` | Window without a frame |
+| `R` | Record | `L` | Lock the window in place |
+| `S` | Screenshot | `T` | Keep on top |
+| `M` | Mute | `I` | Show statistics |
+| `B` | Black or blurred background | | |
+
+## Picture and sound settings
+
+| Setting | Choices | Good to know |
+|---|---|---|
+| **Quality** | Low, Medium, High, Max | Max needs a cable or very fast Wi-Fi. |
+| **Size** | Auto, 720p, 1080p | Use 720p on a slow network. |
+| **Smoothness** | 30 or 60 fps | 60 for games and video, 30 for documents. |
+| **Sound delay** | Auto, 0.5 to 2 s | 1 second is steady on LG TVs. The picture waits for the sound, so both stay together. |
+| **Windows volume** | On or off | Windows makes the sent sound louder or quieter. The volume of the TV has its own slider. |
+
+## English and Arabic
+
+<img src="images/arabic.png" alt="The app in Arabic, from right to left" width="100%">
+
+The app follows the language of Windows. You can also choose it in **General**. In Arabic, the whole app goes from right to left.
+
+<details>
+<summary><b>See the light theme</b></summary>
+<br>
+<img src="images/light.png" alt="The light theme" width="100%">
+</details>
+
+## What you need
+
+- 64-bit Windows 10 or 11.
+- Both devices on the same network.
+- To send to a TV: a TV or streaming box that can show the screen of an Apple device. Most testing was done on LG TVs.
+- To receive: an iPhone, iPad or Mac, or another PC with Aircast.
+
+Android phones cannot send their screen to it.
+
+## Something not working?
+
+<details>
+<summary><b>The TV or the PC is not in the list</b></summary>
+
+- Check that both are on the same network, not on a guest network.
+- In Windows, set the network to **Private**.
+- Open **General → System check** in the app. It looks at the network, the firewall and the graphics card.
+</details>
+
+<details>
+<summary><b>The sound stutters on the TV</b></summary>
+
+Set **Sound delay** to 1 second or more. On weak Wi-Fi, also lower **Quality** or **Size**.
+</details>
+
+<details>
+<summary><b>The phone connects, but there is sound and no picture</b></summary>
+
+Update to version 1.2.1 or newer. If the app asks you to connect again, start screen mirroring on the phone once more. You can also set **Cast to PC → Size** to 1080p.
+</details>
+
+<details>
+<summary><b>There is a delay</b></summary>
+
+This is normal when sending to a TV: the picture waits for the sound. It is fine for films and slides, but not for fast games.
+</details>
+
+## Updates and removal
+
+The app looks here for a new version once a day, or when you click **Check for updates**. It never installs one without your click, and your settings stay.
+
+To remove it, open **Windows Settings → Apps → Installed apps**.
 
 ## License
 
-Free software under the GNU GPL 3, with no warranty. The complete source code comes with the app: after installing, it is `source.zip` in the app's folder, inside `%LOCALAPPDATA%\Programs`. Based on [RustPlay](https://github.com/alvarilloo/rustplay) and other open source projects; see [NOTICE](NOTICE).
+Free software under the [GNU GPL 3](LICENSE), with no warranty. The complete source code comes with the app: after installing, it is `source.zip` in the app's folder, inside `%LOCALAPPDATA%\Programs`.
 
-An independent project, not made or approved by Apple or any TV maker.
+Based on [RustPlay](https://github.com/alvarilloo/rustplay) and other open source projects. See [NOTICE](NOTICE).
+
+An independent project, not made or approved by Apple or any TV maker. iPhone, iPad and Mac are trademarks of Apple Inc.
