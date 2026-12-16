@@ -108,6 +108,7 @@ Android phones cannot do this by themselves: they need an app that sends to an A
 
 - Check that both are on the same network, not on a guest network.
 - In Windows, set the network to **Private**.
+- Check that the router of that network is on. Without it a TV refuses connections, and some TVs also need internet.
 - Open **General → System check** in the app. It looks at the network, the firewall and the graphics card.
 </details>
 
@@ -131,7 +132,7 @@ This is normal when sending to a TV: the picture waits for the sound. It is fine
 
 ## Updates and removal
 
-The app looks here for a new version once a day, or when you click **Check for updates**. It never installs one without your click, and your settings stay.
+The app looks here for a new version once a day, or when you click **About → Check for updates**. It never installs one without your click, and your settings stay.
 
 To remove it, open **Windows Settings → Apps → Installed apps**.
 
