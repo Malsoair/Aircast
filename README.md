@@ -31,6 +31,7 @@
 | 📺 **PC to TV** | Send a whole screen, or only one window, with sound. Up to 1080p at 60 fps. |
 | 📱 **Devices to PC** | Your PC works like an Apple TV. Anything that can show its screen on an Apple TV can show it on your PC, with sound. |
 | 🎬 **Videos and photos** | Play videos sent from apps such as YouTube, and view photos and slideshows. |
+| 🎵 **Music** | Play music from your phone on the PC. The song and its cover appear in Windows, and the media keys of the keyboard control it. |
 | ⏺ **Record** | Save the received screen as a video or a screenshot. |
 | 🔒 **You decide who connects** | Accept or decline each new device, or use a PIN code. |
 
@@ -58,7 +59,16 @@ The app then lives in a small icon next to the clock.
 2. On the iPhone or iPad, open Control Center and tap **Screen Mirroring**. On a Mac, use the same button in the menu bar.
 3. Choose your PC, then click **Allow** on the PC.
 
-Tick **Remember my choice** if that device should connect without asking next time.
+Tick **Remember my choice** if that device should connect without asking next time. To change it later, open **Cast to PC → Known devices**.
+
+To end a connection, click **Disconnect** next to the device.
+
+### Play music from a phone
+
+1. On the phone, play a song and tap the sound output button.
+2. Choose your PC.
+
+The song and its cover appear in the panel and in the Windows media controls. Use the buttons there, or the play, next and previous keys of your keyboard.
 
 ### The menu of the icon
 
@@ -80,9 +90,11 @@ Move the mouse over the received picture to see its buttons, or use the keyboard
 | `M` | Mute | `I` | Show statistics |
 | `B` | Black or blurred background | | |
 
-## Picture and sound settings
+## What is sent to the TV
 
-<img src="images/settings.png" alt="The Picture and sound page" width="100%">
+Open **Send to TV** and click **Picture** or **Sound**. The panel has the same choices behind **Options**.
+
+<img src="images/settings.png" alt="The Send to TV page with the picture settings open" width="100%">
 
 | Setting | Choices | Good to know |
 |---|---|---|
@@ -144,7 +156,7 @@ This is normal when sending to a TV: the picture waits for the sound. It is fine
 
 ## Updates and removal
 
-The app looks here for a new version once a day, or when you click **About → Check for updates**. It never installs one without your click, and your settings stay.
+The app looks here for a new version when it starts and every few hours, or when you click **About → Check for updates**. Green means you have the newest version, blue means there is a new one. It never installs one without your click, and your settings stay.
 
 To remove it, open **Windows Settings → Apps → Installed apps**.
 
