@@ -25,8 +25,7 @@
 | | |
 |---|---|
 | 📺 **PC to TV** | Send a whole screen, or only one window, with sound. Up to 1080p at 60 fps. |
-| 📱 **Phone to PC** | See an iPhone, iPad or Mac on your PC, with its sound. |
-| 💻 **PC to PC** | Send the screen of one PC to another one that has Aircast. |
+| 📱 **Devices to PC** | Your PC works like an Apple TV. Anything that can show its screen on an Apple TV can show it on your PC, with sound. |
 | 🎬 **Videos and photos** | Play videos sent from apps such as YouTube, and view photos and slideshows. |
 | ⏺ **Record** | Save the received screen as a video or a screenshot. |
 | 🔒 **You decide who connects** | Accept or decline each new device, or use a PIN code. |
@@ -56,10 +55,6 @@ The app then lives in a small icon next to the clock.
 3. Choose your PC, then click **Allow** on the PC.
 
 Tick **Remember my choice** if that device should connect without asking next time.
-
-### Send one PC to another
-
-Install Aircast on both PCs. The other PC appears in the list, like a TV.
 
 ## Receiving on your PC
 
@@ -102,9 +97,9 @@ The app follows the language of Windows. You can also choose it in **General**. 
 - 64-bit Windows 10 or 11.
 - Both devices on the same network.
 - To send to a TV: a TV or streaming box that can show the screen of an Apple device. Most testing was done on LG TVs.
-- To receive: an iPhone, iPad or Mac, or another PC with Aircast.
+- To receive: an iPhone, iPad or Mac, or any other device or app that can send its screen to an Apple TV. It does not need Aircast.
 
-Android phones cannot send their screen to it.
+Android phones cannot do this by themselves: they need an app that sends to an Apple TV.
 
 ## Something not working?
 
