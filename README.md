@@ -29,6 +29,7 @@
 | | |
 |---|---|
 | 📺 **PC to TV** | Send a whole screen, or only one window, with sound. Up to 1080p at 60 fps. |
+| 🖥 **TV as another screen** | Turn the TV into one more screen of your PC instead of a copy. Aircast asks before it adds the small display driver for it. |
 | 📱 **Devices to PC** | Your PC works like an Apple TV. Anything that can show its screen on an Apple TV can show it on your PC, with sound. |
 | 🎬 **Videos and photos** | Play videos sent from apps such as YouTube, and view photos and slideshows. |
 | 🎵 **Music** | Play music from your phone on the PC. The song and its cover appear in Windows, and the media keys of the keyboard control it. |
